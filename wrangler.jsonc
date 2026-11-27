@@ -1,0 +1,13 @@
+{
+  "name": "bajumeter-hyperdrive-smoke",
+  "account_id": "5ffbe09e6623ac3db67e83c9c7c8fee1",
+  "main": "index.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "c13cb5bbd9df4c88a4ada758521cd4ae"
+    }
+  ]
+}
